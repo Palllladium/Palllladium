@@ -30,15 +30,30 @@ def render(days):
     def point(i,j):
         h = 88*weeks[i]/max(1,peak)*math.exp(-(j-1)**2/52)
         return f'{x(i):.1f},{137+3.4*j-h:.1f}'
+    def line(coords, color, opacity, title=''):
+        # Same vertex count in both paths lets the browser morph a flat grid.
+        flat = 'M' + ' '.join(f'{x(i):.1f},{137+3.4*j:.1f}' for i,j in coords)
+        final = 'M' + ' '.join(point(i,j) for i,j in coords)
+        return (f'<path d="{final}" style="--flat:path(\'{flat}\')" '
+                f'stroke="{color}" opacity="{opacity}">{title}</path>')
+
     for theme,ink,muted,blue,accent in [('dark','#e6edf3','#9aaaba','#70a7ff','#64e7cd'),('light','#192c40','#536779','#386cc2','#007969')]:
         s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" font-family="Arial,sans-serif" font-size="17" fill="{muted}">',
              f'<text x="0" y="22" font-size="20" fill="{ink}">{label}</text><text x="900" y="22" text-anchor="end">52 weeks · peak {peak}</text>']
+        s.append("""<style>
+@media (prefers-reduced-motion:no-preference) {
+  @supports (d:path('M0 0L1 1')) {
+    .mesh path { animation: rise 1.8s cubic-bezier(.33,0,.2,1) both; }
+    @keyframes rise { 0%, 12% { d:var(--flat); } }
+  }
+}
+</style><g class="mesh" fill="none" stroke-linejoin="round">""")
         for j in range(13):
-            points = ' '.join(point(i,j) for i in range(52))
-            s.append(f'<polyline points="{points}" fill="none" stroke="{accent}" opacity=".8" stroke-linejoin="round"/>')
+            s.append(line([(i,j) for i in range(52)], accent, '.8'))
         for i in range(52):
-            points = ' '.join(point(i,j) for j in range(13))
-            s.append(f'<polyline points="{points}" fill="none" stroke="{blue}" opacity=".6"><title>Week of {dates[i*7]:%d %b %Y}: {weeks[i]}</title></polyline>')
+            title = f'<title>Week of {dates[i*7]:%d %b %Y}: {weeks[i]}</title>'
+            s.append(line([(i,j) for j in range(13)], blue, '.6', title))
+        s.append('</g>')
         s.append(f'<path d="M12 188H888" stroke="{muted}" opacity=".6"/>')
         for i in [0,13,26,39,51]:
             anchor = 'start' if i==0 else 'end' if i==51 else 'middle'

@@ -1,7 +1,7 @@
-name: Weekly activity
+name: Profile updates
 on:
   schedule:
-    - cron: '17 6 * * 0'
+    - cron: '17 6 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -10,14 +10,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: python3 scripts/release.py
       - run: python3 scripts/weeks.py
         env:
           GH_TOKEN: ${{ github.token }}
           LC_ALL: C.UTF-8
       - run: |
-          git add assets/weeks-*.svg
+          git add README.md assets/weeks-*.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Update weekly contributions'
+          git commit -m 'Refresh release and weekly contributions'
           git push

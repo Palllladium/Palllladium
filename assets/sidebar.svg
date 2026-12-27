@@ -1,3 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="256" viewBox="0 0 480 256" font-family="Arial,sans-serif"><rect width="480" height="256" fill="#101f30" rx="16"/><rect x="22" y="21" width="436" height="214" rx="10" stroke="#415978" fill="#0c1929"/><path stroke="#354e69" d="M22 56H458M238 56V235"/><text x="45" y="46" fill="#becfea" font-size="17">Freehand</text><text x="261" y="46" fill="#becfea" font-size="17">model.py</text><circle cx="431" cy="39" r="5" fill="#62e4cd"/>
-<rect x="60" y="74" width="157" height="35" rx="10" fill="#233e5d"/><text x="80" y="97" fill="#d5e6f8" font-size="17">Refine the loss</text><path d="M42 130h154 M42 144h110" stroke="#748fae" stroke-width="6" stroke-linecap="round"/><rect x="39" y="171" width="179" height="42" rx="7" fill="#163a41"/><text x="56" y="198" font-size="17" fill="#6ce6d0">✓  Review diff</text>
-<rect x="239" y="112" width="218" height="29" fill="#482c3d"/><rect x="239" y="141" width="218" height="54" fill="#113b3f"/><path stroke-linecap="round" stroke-width="7" stroke="#89aff6" d="M265 78h36m14 0h71M284 97h45m14 0h73M285 212h63"/><path stroke-width="7" stroke-linecap="round" stroke="#f3939c" d="M285 127h45m15 0h43"/><path stroke-width="7" stroke-linecap="round" stroke="#61d7bd" d="M285 156h73m15 0h48M303 179h96"/><g fill="#d5e6f8" font-size="21"><text x="251" y="134">−</text><text x="251" y="163">+</text><text x="251" y="186">+</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" font-family="Arial,sans-serif" font-size="19" fill="#d7e6fa">
+<title>Freehand Sidebar · chat and inline review</title>
+<rect width="600" height="320" rx="18" fill="#101f30"/>
+<rect x="18" y="18" width="564" height="284" rx="12" stroke="#425c78" fill="#0c1929"/>
+<path stroke="#354e69" d="M18 61H582 M299 18V302"/>
+<text x="38" y="47" font-weight="bold">Freehand</text>
+<path d="M199 33h19m-19 7h15m-15 7h19m19 -7h16m-8 -8v16" stroke="#9db5d4" stroke-width="2.5"/><circle cx="274" cy="40" r="6" fill="#62e4cd"/>
+<text x="317" y="47" fill="#88b8ff" font-family="monospace">&lt;/&gt;</text><text x="365" y="47">model.py</text><text x="546" y="47" fill="#98aecd">×</text>
+<rect x="68" y="78" width="211" height="38" rx="11" fill="#233e5d"/><text x="84" y="103">Refine the loss</text>
+<path d="M38 138l6 6 11 -13" fill="none" stroke="#62e4cd" stroke-width="3"/><text x="67" y="146">Updated model.py</text>
+<text x="38" y="183" fill="#75ddce">Review changes</text><text x="218" y="183" fill="#9ebbf1">Undo</text>
+<rect x="34" y="204" width="248" height="83" rx="10" stroke="#45607e" fill="#112238"/><text x="48" y="234" fill="#a1b6cf">Ask Freehand</text><text x="48" y="270" fill="#b2cfed" font-size="17">Local model ⌄</text><circle cx="256" cy="262" r="15" fill="#61d7bd"/><path d="M256 270v-16l-7 7m7 -7 7 7" fill="none" stroke="#112238" stroke-width="2.5"/>
+<path fill="#482c3d" d="M300 131h281v35H300z"/><path fill="#113b3f" d="M300 166h281v69H300z"/>
+<g font-size="18" font-family="monospace"><text x="318" y="90" fill="#85b1ff">def loss(x, y):</text><text x="347" y="119">d = x - y</text><text x="311" y="155" fill="#ffb2b6">−  return d.sum()</text><text x="311" y="190" fill="#78e9cc">+  e = d.square()</text><text x="311" y="221" fill="#78e9cc">+  return e.mean()</text></g>
+<path d="M331 263h92m13 0h46M349 280h167" stroke="#425e81" stroke-width="6" stroke-linecap="round"/></svg>
