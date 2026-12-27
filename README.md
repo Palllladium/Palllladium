@@ -6,8 +6,9 @@
 </p>
 
 <p align="center">
+  <br>
   PhD Student · Peter the Great St. Petersburg Polytechnic University<br>
-  <a href="https://orcid.org/0009-0006-0121-1223">ORCID</a> &nbsp;·&nbsp; <a href="mailto:palladium.research@outlook.com">palladium.research@outlook.com</a>
+  <a href="https://orcid.org/0009-0006-0121-1223">ORCID</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="mailto:palladium.research@outlook.com">palladium.research@outlook.com</a><br><br>
 </p>
 
 <table>
@@ -20,6 +21,8 @@ A three-stage cascade for aligning 3D brain MRI scans without segmentation label
 </tr>
 </table>
 
+<div><br></div>
+
 <table>
 <tr>
 <td width="39%"><a href="https://github.com/Palllladium/freehand-sidebar/blob/main/docs/demo.gif"><img width="100%" src="assets/sidebar.svg" alt="Freehand chat and code diff — watch the demo"></a></td>
@@ -29,6 +32,8 @@ Resume Microsoft Freehand sessions, work with local or cloud models and review c
 <a href="https://marketplace.visualstudio.com/items?itemName=palllladium.freehand-sidebar">Marketplace</a> · <a href="https://github.com/Palllladium/freehand-sidebar/blob/main/docs/demo.gif">Demo</a> · <a href="https://github.com/Palllladium/freehand-sidebar/releases">Releases</a></td>
 </tr>
 </table>
+
+<div><br></div>
 
 ### Publications & Presentations
 
@@ -50,16 +55,19 @@ D. V. Pasenko, R. V. Davydov · *Modern Development of Magnetic Resonance (MDMR 
 </details>
 
 <p align="center">
+  <br>
   <strong>Cite the journal and IEEE papers</strong><br>
   <sub>2 references per file</sub>
 </p>
 <p align="center">
-  <a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.bib"><img src="assets/bib.svg" width="46%" height="54" alt="BibTeX for LaTeX"></a>&nbsp;&nbsp;<a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.ris"><img src="assets/ris.svg" width="46%" height="54" alt="RIS for Zotero"></a>
+  <a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.bib"><img src="assets/bib.svg" width="46%" height="54" alt="BibTeX for LaTeX"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.ris"><img src="assets/ris.svg" width="46%" height="54" alt="RIS for Zotero"></a><br><br>
 </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/weeks-dark.svg">
   <img src="assets/weeks-light.svg" width="100%" alt="Weekly GitHub contributions over 52 complete weeks">
 </picture>
+
+<div><br></div>
 
 <a href="#selected-projects"><img src="assets/footer.svg" width="100%" alt="Back to selected projects"></a>
