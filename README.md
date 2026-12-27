@@ -5,7 +5,7 @@
 
 <p align="center">
   Postgraduate student · Peter the Great St. Petersburg Polytechnic University<br>
-  <a href="https://orcid.org/0009-0006-0121-1223">ORCID</a> · <a href="https://elibrary.ru/item.asp?id=91848873">eLIBRARY publication</a>
+  <a href="https://orcid.org/0009-0006-0121-1223">ORCID</a>
 </p>
 
 ## Selected projects
@@ -41,16 +41,18 @@ D. V. Pasenko · *IEEE ElCon-CN*, pp. 120–127 · 2026
 <details>
 <summary>Additional conference work in Russian</summary>
 
-- Каскадная трансформерная архитектура для несупервизируемой регистрации МРТ головного мозга. *Молодежь и современные информационные технологии*, Томск, 2026, с. 249–254. [eLIBRARY ID 91848873](https://elibrary.ru/item.asp?id=91848873)
+- Каскадная трансформерная архитектура для несупервизируемой регистрации МРТ головного мозга. *Молодежь и современные информационные технологии*, Томск, 2026, с. 249–254.
 - CTCF как универсальный плагин: каскадное уточнение для различных базовых сетей в задаче регистрации медицинских изображений. *SEDM-2026*, Санкт-Петербург. Принята к публикации.
 
 </details>
 
-### Cite the CTCF papers
-
-Both the journal article and the IEEE conference paper are included in each file.
-
-<a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.bib"><img src="assets/bib.svg" width="144" alt="BibTeX for LaTeX"></a> <a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.ris"><img src="assets/ris.svg" width="144" alt="RIS for Zotero"></a>
+<p align="center">
+  <strong>Cite both CTCF papers</strong><br>
+  <sub>Journal article and IEEE conference paper · 2 references per file</sub>
+</p>
+<p align="center">
+  <a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.bib"><img src="assets/bib.svg" width="46%" height="54" alt="BibTeX for LaTeX"></a>&nbsp;&nbsp;<a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.ris"><img src="assets/ris.svg" width="46%" height="54" alt="RIS for Zotero"></a>
+</p>
 
 ## Activity
 
