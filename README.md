@@ -10,7 +10,15 @@
   <a href="https://orcid.org/0009-0006-0121-1223">ORCID</a> &nbsp;·&nbsp; <a href="mailto:palladium.research@outlook.com">palladium.research@outlook.com</a>
 </p>
 
-### Selected projects
+<table>
+<tr>
+<td width="39%"><a name="selected-projects"></a><a href="https://github.com/Palllladium/CTCF/tree/v1.0#results"><img width="100%" src="assets/ctcf.svg" alt="Three-stage alignment schematic — see results"></a></td>
+<td width="61%"><strong><a href="https://github.com/Palllladium/CTCF">CTCF</a></strong> · Medical image registration<br>
+A three-stage cascade for aligning 3D brain MRI scans without segmentation labels during training.<br>
+<sub>Dice (v1.0): OASIS 0.8208 · IXI 0.7624 · 295.96M parameters</sub><br>
+<a href="https://doi.org/10.5281/zenodo.19665292">Model weights</a> · <a href="https://github.com/Palllladium/CTCF/tree/v1.0#results">Results</a> · <a href="https://doi.org/10.3390/make8050122">Paper</a></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -22,23 +30,16 @@ Resume Microsoft Freehand sessions, work with local or cloud models and review c
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="39%"><a href="https://github.com/Palllladium/CTCF/tree/v1.0#results"><img width="100%" src="assets/ctcf.svg" alt="Three-stage alignment schematic — see results"></a></td>
-<td width="61%"><strong><a href="https://github.com/Palllladium/CTCF">CTCF</a></strong> · Medical image registration<br>
-A three-stage cascade for aligning 3D brain MRI scans without segmentation labels during training.<br>
-<sub>Dice (v1.0): OASIS 0.8208 · IXI 0.7624 · 295.96M parameters</sub><br>
-<a href="https://doi.org/10.5281/zenodo.19665292">Model weights</a> · <a href="https://github.com/Palllladium/CTCF/tree/v1.0#results">Results</a> · <a href="https://doi.org/10.3390/make8050122">Paper</a></td>
-</tr>
-</table>
-
-### Publications
+### Publications & Presentations
 
 **[CTCF: A Three-Level Coarse-to-Fine Cascade for Unsupervised Deformable Medical Image Registration](https://doi.org/10.3390/make8050122)**  
 D. Pasenko, R. Davydov · *Machine Learning and Knowledge Extraction* 8(5), 122 · 2026
 
 **[CTCF: Cascaded Transformer with Cross-Attention and Super-Resolution for Unsupervised Medical Image Registration](https://doi.org/10.1109/elcon-cn69892.2026.11414003)**  
 D. V. Pasenko · *IEEE ElCon-CN*, pp. 120–127 · 2026
+
+**CTCF as a backbone-agnostic cascade plug-in for deformable 3D brain MRI registration**<br>
+D. V. Pasenko, R. V. Davydov · *Modern Development of Magnetic Resonance (MDMR 2026)* · Poster 8-Po4 · Kazan, 1 October 2026
 
 <details>
 <summary>Additional conference work in Russian</summary>
@@ -49,14 +50,12 @@ D. V. Pasenko · *IEEE ElCon-CN*, pp. 120–127 · 2026
 </details>
 
 <p align="center">
-  <strong>Cite both CTCF papers</strong><br>
-  <sub>Journal article and IEEE conference paper · 2 references per file</sub>
+  <strong>Cite the journal and IEEE papers</strong><br>
+  <sub>2 references per file</sub>
 </p>
 <p align="center">
   <a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.bib"><img src="assets/bib.svg" width="46%" height="54" alt="BibTeX for LaTeX"></a>&nbsp;&nbsp;<a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.ris"><img src="assets/ris.svg" width="46%" height="54" alt="RIS for Zotero"></a>
 </p>
-
-### Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/weeks-dark.svg">
