@@ -1,14 +1,16 @@
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <img src="assets/header-light.svg" width="100%" alt="Daniil Pasenko — Machine learning and software engineering">
 </picture>
+</p>
 
 <p align="center">
   Postgraduate student · Peter the Great St. Petersburg Polytechnic University<br>
-  <a href="https://orcid.org/0009-0006-0121-1223">ORCID</a>
+  <a href="https://orcid.org/0009-0006-0121-1223">ORCID</a> &nbsp;·&nbsp; <a href="mailto:palladium.research@outlook.com">palladium.research@outlook.com</a>
 </p>
 
-## Selected projects
+### Selected projects
 
 <table>
 <tr>
@@ -30,7 +32,7 @@ A three-stage cascade for aligning 3D brain MRI scans without segmentation label
 </tr>
 </table>
 
-## Publications
+### Publications
 
 **[CTCF: A Three-Level Coarse-to-Fine Cascade for Unsupervised Deformable Medical Image Registration](https://doi.org/10.3390/make8050122)**  
 D. Pasenko, R. Davydov · *Machine Learning and Knowledge Extraction* 8(5), 122 · 2026
@@ -54,7 +56,7 @@ D. V. Pasenko · *IEEE ElCon-CN*, pp. 120–127 · 2026
   <a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.bib"><img src="assets/bib.svg" width="46%" height="54" alt="BibTeX for LaTeX"></a>&nbsp;&nbsp;<a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.ris"><img src="assets/ris.svg" width="46%" height="54" alt="RIS for Zotero"></a>
 </p>
 
-## Activity
+### Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/weeks-dark.svg">
