@@ -37,10 +37,12 @@ def render(days):
         return (f'<path d="{final}" style="--flat:path(\'{flat}\')" '
                 f'stroke="{color}" opacity="{opacity}">{title}</path>')
 
-    for theme,ink,muted,blue,accent in [('dark','#e6edf3','#9aaaba','#70a7ff','#64e7cd'),('light','#192c40','#536779','#386cc2','#007969')]:
-        s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" font-family="Arial,sans-serif" font-size="17" fill="{muted}">',
-             f'<text x="0" y="22" font-size="20" fill="{ink}">{label}</text><text x="900" y="22" text-anchor="end">52 weeks · peak {peak}</text>']
+    for theme,muted,blue,accent in [('dark','#9aaaba','#70a7ff','#64e7cd'),('light','#536779','#386cc2','#007969')]:
+        s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" font-family="Arial,sans-serif" font-size="14" fill="{muted}">',
+             f'<text x="0" y="22">{label}</text><text x="900" y="22" text-anchor="end">52 weeks · peak {peak}</text>']
         s.append("""<style>
+@media (max-width: 600px) { text { font-size: 19px; } }
+@media (max-width: 400px) { text { font-size: 23px; } }
 @media (prefers-reduced-motion:no-preference) {
   @supports (d:path('M0 0L1 1')) {
     .mesh path { animation: rise 1.8s cubic-bezier(.33,0,.2,1) both; }
