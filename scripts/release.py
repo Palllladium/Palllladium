@@ -1,8 +1,9 @@
 """Update the single release link in the project card."""
 import json
+import os
 from pathlib import Path
 import re
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 
 def update(tag):
@@ -21,5 +22,8 @@ def update(tag):
 
 
 if __name__ == '__main__':
-    with urlopen('https://api.github.com/repos/Palllladium/freehand-sidebar/releases/latest', timeout=30) as response:
+    req = Request('https://api.github.com/repos/Palllladium/freehand-sidebar/releases/latest')
+    if token := os.getenv('GH_TOKEN'):
+        req.add_header('Authorization', 'Bearer ' + token)
+    with urlopen(req, timeout=30) as response:
         update(json.load(response)['tag_name'])

@@ -3,6 +3,11 @@
   <img src="assets/header-light.svg" width="100%" alt="Daniil Pasenko — Machine learning and software engineering">
 </picture>
 
+<p align="center">
+  Postgraduate student · Peter the Great St. Petersburg Polytechnic University<br>
+  <a href="https://orcid.org/0009-0006-0121-1223">ORCID</a> · <a href="https://elibrary.ru/item.asp?id=91848873">eLIBRARY publication</a>
+</p>
+
 ## Selected projects
 
 <table>
@@ -13,6 +18,9 @@ Resume Microsoft Freehand sessions, work with local or cloud models and review c
 <sub><a href="https://github.com/Palllladium/freehand-sidebar/releases/tag/v1.1.8">v1.1.8</a> · Windows x64 · WSL · Up to 3 parallel chats</sub><br>
 <a href="https://marketplace.visualstudio.com/items?itemName=palllladium.freehand-sidebar">Marketplace</a> · <a href="https://github.com/Palllladium/freehand-sidebar/blob/main/docs/demo.gif">Demo</a> · <a href="https://github.com/Palllladium/freehand-sidebar/releases">Releases</a></td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="39%"><a href="https://github.com/Palllladium/CTCF/tree/v1.0#results"><img width="100%" src="assets/ctcf.svg" alt="Three-stage alignment schematic — see results"></a></td>
 <td width="61%"><strong><a href="https://github.com/Palllladium/CTCF">CTCF</a></strong> · Medical image registration<br>
@@ -38,10 +46,11 @@ D. V. Pasenko · *IEEE ElCon-CN*, pp. 120–127 · 2026
 
 </details>
 
-## Awards & Grants
+### Cite the CTCF papers
 
-**2026 · Saint Petersburg Research Grant**<br>
-Winner of the city’s grant competition for students and postgraduate researchers during master’s studies.
+Both the journal article and the IEEE conference paper are included in each file.
+
+<a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.bib"><img src="assets/bib.svg" width="144" alt="BibTeX for LaTeX"></a> <a href="https://github.com/Palllladium/Palllladium/raw/refs/heads/main/citations/ctcf.ris"><img src="assets/ris.svg" width="144" alt="RIS for Zotero"></a>
 
 ## Activity
 
@@ -49,3 +58,5 @@ Winner of the city’s grant competition for students and postgraduate researche
   <source media="(prefers-color-scheme: dark)" srcset="assets/weeks-dark.svg">
   <img src="assets/weeks-light.svg" width="100%" alt="Weekly GitHub contributions over 52 complete weeks">
 </picture>
+
+<a href="#selected-projects"><img src="assets/footer.svg" width="100%" alt="Back to selected projects"></a>

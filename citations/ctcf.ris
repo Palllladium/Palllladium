@@ -1,0 +1,25 @@
+TY  - JOUR
+AU  - Pasenko, Daniil
+AU  - Davydov, Roman
+TI  - CTCF: A Three-Level Coarse-to-Fine Cascade for Unsupervised Deformable Medical Image Registration
+JO  - Machine Learning and Knowledge Extraction
+PY  - 2026
+PB  - MDPI AG
+VL  - 8
+IS  - 5
+SP  - 122
+DO  - 10.3390/make8050122
+UR  - https://doi.org/10.3390/make8050122
+ER  -
+
+TY  - CPAPER
+AU  - Pasenko, Daniil V.
+TI  - CTCF: Cascaded Transformer with Cross-Attention and Super-Resolution for Unsupervised Medical Image Registration
+T2  - 2026 ElCon Conference of Young Researchers in Communication and Networking, Signal Processing & Analysis, Biomedical and Environmental Engineering (ElCon-CN)
+PY  - 2026
+PB  - IEEE
+SP  - 120
+EP  - 127
+DO  - 10.1109/elcon-cn69892.2026.11414003
+UR  - https://doi.org/10.1109/elcon-cn69892.2026.11414003
+ER  -
