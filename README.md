@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  Postgraduate student · Peter the Great St. Petersburg Polytechnic University<br>
+  PhD Student · Peter the Great St. Petersburg Polytechnic University<br>
   <a href="https://orcid.org/0009-0006-0121-1223">ORCID</a> &nbsp;·&nbsp; <a href="mailto:palladium.research@outlook.com">palladium.research@outlook.com</a>
 </p>
 

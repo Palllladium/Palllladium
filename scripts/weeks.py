@@ -38,11 +38,11 @@ def render(days):
                 f'stroke="{color}" opacity="{opacity}">{title}</path>')
 
     for theme,muted,blue,accent in [('dark','#9aaaba','#70a7ff','#64e7cd'),('light','#536779','#386cc2','#007969')]:
-        s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" font-family="Arial,sans-serif" font-size="14" fill="{muted}">',
-             f'<text x="0" y="22">{label}</text><text x="900" y="22" text-anchor="end">52 weeks · peak {peak}</text>']
+        s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 9 900 219" font-family="Arial,sans-serif" font-size="14" fill="{muted}">',
+             f'<g class="summary"><text x="0" y="22">{label}</text><text x="900" y="22" text-anchor="end">52 weeks · peak {peak}</text></g>']
         s.append("""<style>
-@media (max-width: 600px) { text { font-size: 19px; } }
-@media (max-width: 400px) { text { font-size: 23px; } }
+@media (max-width: 600px) { text { font-size: 19px; } .summary { transform: translateY(4px); } }
+@media (max-width: 400px) { text { font-size: 23px; } .summary { transform: translateY(7px); } }
 @media (prefers-reduced-motion:no-preference) {
   @supports (d:path('M0 0L1 1')) {
     .mesh path { animation: rise 1.8s cubic-bezier(.33,0,.2,1) both; }

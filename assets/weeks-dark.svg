@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" font-family="Arial,sans-serif" font-size="14" fill="#9aaaba">
-<text x="0" y="22">315 contributions · 133 active days</text><text x="900" y="22" text-anchor="end">52 weeks · peak 27</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 9 900 219" font-family="Arial,sans-serif" font-size="14" fill="#9aaaba">
+<g class="summary"><text x="0" y="22">315 contributions · 133 active days</text><text x="900" y="22" text-anchor="end">52 weeks · peak 27</text></g>
 <style>
-@media (max-width: 600px) { text { font-size: 19px; } }
-@media (max-width: 400px) { text { font-size: 23px; } }
+@media (max-width: 600px) { text { font-size: 19px; } .summary { transform: translateY(4px); } }
+@media (max-width: 400px) { text { font-size: 23px; } .summary { transform: translateY(7px); } }
 @media (prefers-reduced-motion:no-preference) {
   @supports (d:path('M0 0L1 1')) {
     .mesh path { animation: rise 1.8s cubic-bezier(.33,0,.2,1) both; }
