@@ -12,6 +12,7 @@
 </p>
 
 <table>
+<tbody>
 <tr>
 <td width="39%"><a name="selected-projects"></a><a href="https://github.com/Palllladium/CTCF/tree/v1.0#results"><img width="100%" src="assets/ctcf.svg" alt="Three-stage alignment schematic — see results"></a></td>
 <td width="61%"><strong><a href="https://github.com/Palllladium/CTCF">CTCF</a></strong> · Medical image registration<br>
@@ -19,11 +20,8 @@ A three-stage cascade for aligning 3D brain MRI scans without segmentation label
 <sub>Dice (v1.0): OASIS 0.8208 · IXI 0.7624 · 295.96M parameters</sub><br>
 <a href="https://doi.org/10.5281/zenodo.19665292">Model weights</a> · <a href="https://github.com/Palllladium/CTCF/tree/v1.0#results">Results</a> · <a href="https://doi.org/10.3390/make8050122">Paper</a></td>
 </tr>
-</table>
-
-<div><br></div>
-
-<table>
+</tbody>
+<tbody>
 <tr>
 <td width="39%"><a href="https://github.com/Palllladium/freehand-sidebar/blob/main/docs/demo.gif"><img width="100%" src="assets/sidebar.svg" alt="Freehand chat and code diff — watch the demo"></a></td>
 <td width="61%"><strong><a href="https://github.com/Palllladium/freehand-sidebar">Freehand Sidebar</a></strong> · VS Code extension<br>
@@ -31,6 +29,7 @@ Resume Microsoft Freehand sessions, work with local or cloud models and review c
 <sub><a href="https://github.com/Palllladium/freehand-sidebar/releases/tag/v1.1.12">v1.1.12</a> · Windows x64 · WSL · Up to 3 parallel chats</sub><br>
 <a href="https://marketplace.visualstudio.com/items?itemName=palllladium.freehand-sidebar">Marketplace</a> · <a href="https://github.com/Palllladium/freehand-sidebar/blob/main/docs/demo.gif">Demo</a> · <a href="https://github.com/Palllladium/freehand-sidebar/releases">Releases</a></td>
 </tr>
+</tbody>
 </table>
 
 <div><br></div>
