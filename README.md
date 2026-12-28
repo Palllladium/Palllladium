@@ -28,7 +28,7 @@ A three-stage cascade for aligning 3D brain MRI scans without segmentation label
 <td width="39%"><a href="https://github.com/Palllladium/freehand-sidebar/blob/main/docs/demo.gif"><img width="100%" src="assets/sidebar.svg" alt="Freehand chat and code diff — watch the demo"></a></td>
 <td width="61%"><strong><a href="https://github.com/Palllladium/freehand-sidebar">Freehand Sidebar</a></strong> · VS Code extension<br>
 Resume Microsoft Freehand sessions, work with local or cloud models and review changes in the editor.<br>
-<sub><a href="https://github.com/Palllladium/freehand-sidebar/releases/tag/v1.1.8">v1.1.8</a> · Windows x64 · WSL · Up to 3 parallel chats</sub><br>
+<sub><a href="https://github.com/Palllladium/freehand-sidebar/releases/tag/v1.1.12">v1.1.12</a> · Windows x64 · WSL · Up to 3 parallel chats</sub><br>
 <a href="https://marketplace.visualstudio.com/items?itemName=palllladium.freehand-sidebar">Marketplace</a> · <a href="https://github.com/Palllladium/freehand-sidebar/blob/main/docs/demo.gif">Demo</a> · <a href="https://github.com/Palllladium/freehand-sidebar/releases">Releases</a></td>
 </tr>
 </table>
